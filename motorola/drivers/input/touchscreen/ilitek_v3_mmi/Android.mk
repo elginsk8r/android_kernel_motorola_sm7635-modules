@@ -1,4 +1,4 @@
-DLKM_DIR := motorola/kernel/modules
+DLKM_DIR := ../sm7635-modules/motorola
 LOCAL_PATH := $(call my-dir)
 
 #if LINUX_VERSION_CODE >= KERNEL_VERSION(5,15,0)

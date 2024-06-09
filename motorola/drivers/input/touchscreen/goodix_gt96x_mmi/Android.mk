@@ -1,4 +1,4 @@
-DLKM_DIR := motorola/kernel/modules
+DLKM_DIR := ../sm7635-modules/motorola
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TOUCHSCREEN_GOODIX_BRL_SPI),true)

@@ -14,6 +14,6 @@ define_mgk_ko(
         "Kbuild",
         "Makefile",
     ]) + [
-        "//motorola/kernel/modules:public_headers",
+        "//../sm7635-modules/motorola:public_headers",
     ],
 )

@@ -1,4 +1,4 @@
-DLKM_DIR := motorola/kernel/modules
+DLKM_DIR := ../sm7635-modules/motorola
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(AF_NOISE_ELIMINATION_ENABLE), true)

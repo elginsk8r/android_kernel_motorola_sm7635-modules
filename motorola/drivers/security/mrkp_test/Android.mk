@@ -1,7 +1,7 @@
 # Test module, can only be used on debugging build.
 ifneq (,$(filter userdebug eng,$(TARGET_BUILD_VARIANT)))
 
-DLKM_DIR := motorola/kernel/modules
+DLKM_DIR := ../sm7635-modules/motorola
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)

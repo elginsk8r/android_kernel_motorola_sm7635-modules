@@ -1,4 +1,4 @@
-DLKM_DIR := motorola/kernel/modules
+DLKM_DIR := ../sm7635-modules/motorola
 LOCAL_PATH := $(call my-dir)
 
 KBUILD_OPTIONS += CONFIG_TOUCHSCREEN_CYPRESS_CYTTSP5=y

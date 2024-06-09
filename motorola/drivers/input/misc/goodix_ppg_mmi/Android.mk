@@ -1,4 +1,4 @@
-DLKM_DIR := motorola/kernel/modules
+DLKM_DIR := ../sm7635-modules/motorola
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(GOODIX_FPS_DRM_PANEL_NOTIFICATIONS),true)
