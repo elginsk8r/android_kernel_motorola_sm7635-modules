@@ -7,6 +7,7 @@
 #include <linux/string.h>
 #include <linux/types.h>
 #include <linux/slab.h>
+#include <linux/mm.h>
 #include <linux/timer.h>
 #include <linux/completion.h>
 #include <linux/module.h>
@@ -69,6 +70,7 @@ uint32_t cam_common_util_remove_duplicate_arr(int32_t *arr, uint32_t num)
 
 	return wr_idx;
 }
+
 
 unsigned long cam_common_wait_for_completion_timeout(
 	struct completion   *complete,
